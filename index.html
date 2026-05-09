@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Secret Auction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💰 Secret Auction</h1>
+
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <input type="number" id="bid" placeholder="Enter your bid amount">
+
+        <button onclick="submitBid()">Submit Bid</button>
+
+        <button onclick="findWinner()">Find Winner</button>
+
+        <h2 id="winner"></h2>
+
+        <h3>Current Bidders</h3>
+
+        <ul id="biddersList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
